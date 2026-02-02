@@ -1,0 +1,442 @@
+* ESTILOS GERAIS - TEMA BLACK */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: #0a0a0a;
+    color: #ffffff;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #1a1a1a;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #333;
+}
+
+h1 {
+    text-align: center;
+    color: #00ff00;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+    text-shadow: 0 0 10px rgba(0, 255, 0, 0.5);
+}
+
+section {
+    margin: 30px 0;
+    padding: 25px;
+    border: 2px solid #333;
+    border-radius: 8px;
+    background: #111111;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+h2 {
+    color: #00ff00;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+    text-shadow: 0 0 5px rgba(0, 255, 0, 0.3);
+}
+
+p {
+    color: #cccccc;
+    margin-bottom: 20px;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* ===================================
+   EXERCÍCIO 1 - FLEX
+   =================================== */
+.ex1 {
+    display: flex;
+    gap: 15px;
+}
+
+.box {
+    flex: 1;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    color: #00ff00;
+    padding: 25px;
+    text-align: center;
+    border: 2px solid #00ff00;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.box:hover {
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.5);
+    transform: translateY(-5px);
+}
+
+@media (max-width: 600px) {
+    .ex1 {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .box {
+        padding: 15px;
+    }
+}
+
+/* ===================================
+   EXERCÍCIO 2 - HEADER
+   =================================== */
+.ex2 {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    color: #00ff00;
+    padding: 25px;
+    text-align: center;
+    border: 2px solid #00ff00;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.2);
+}
+
+.ex2 h3 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.ex2 p {
+    margin: 10px 0 0 0;
+    color: #cccccc;
+}
+
+@media (max-width: 600px) {
+    .ex2 {
+        background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+        border-color: #ff0000;
+        color: #ff0000;
+    }
+    .ex2 h3,
+    .ex2 p {
+        color: #ff0000;
+    }
+}
+
+/* ===================================
+   EXERCÍCIO 3 - TEXTO
+   =================================== */
+.ex3 {
+    font-size: 2.5rem;
+    color: #00ff00;
+    text-align: center;
+    font-weight: bold;
+    text-shadow: 0 0 10px rgba(0, 255, 0, 0.3);
+}
+
+@media (max-width: 600px) {
+    .ex3 {
+        font-size: 1.2rem;
+    }
+}
+
+/* ===================================
+   EXERCÍCIO 4 - MENU
+   =================================== */
+.ex4 {
+    display: flex;
+    gap: 12px;
+}
+
+.ex4 a {
+    flex: 1;
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    color: #00ff00;
+    text-decoration: none;
+    text-align: center;
+    border: 2px solid #00ff00;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.1);
+}
+
+.ex4 a:hover {
+    background: #00ff00;
+    color: #000000;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.6);
+}
+
+@media (max-width: 600px) {
+    .ex4 {
+        flex-direction: column;
+        gap: 8px;
+    }
+    .ex4 a {
+        padding: 10px 15px;
+    }
+}
+
+/* ===================================
+   EXERCÍCIO 5 - LARGURA
+   =================================== */
+.ex5 {
+    width: 50%;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    color: #ff6600;
+    padding: 25px;
+    text-align: center;
+    border: 2px solid #ff6600;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0 0 10px rgba(255, 102, 0, 0.2);
+}
+
+@media (max-width: 600px) {
+    .ex5 {
+        width: 100%;
+        padding: 15px;
+    }
+}
+
+/* ===================================
+   EXERCÍCIO 6 - GRID
+   =================================== */
+.ex6 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.card {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    color: #9933ff;
+    padding: 20px;
+    text-align: center;
+    border: 2px solid #9933ff;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0 0 10px rgba(153, 51, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 0 20px rgba(153, 51, 255, 0.5);
+    transform: translateY(-5px);
+}
+
+@media (max-width: 600px) {
+    .ex6 {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    .card {
+        padding: 15px;
+    }
+}
+
+/* ===================================
+   EXERCÍCIO 7 - OCULTAR
+   =================================== */
+.ex7-img {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    color: #ff6600;
+    padding: 25px;
+    margin-bottom: 15px;
+    text-align: center;
+    border: 2px solid #ff6600;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(255, 102, 0, 0.2);
+}
+
+.ex7-img img {
+    width: 150px;
+    height: auto;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ff6600;
+}
+
+@media (max-width: 600px) {
+    .ex7-img {
+        display: none;
+    }
+}
+
+/* ===================================
+   EXERCÍCIO 8 - BOTÃO
+   =================================== */
+.ex8 {
+    padding: 20px 40px;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    color: #00ff00;
+    border: 2px solid #00ff00;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.2);
+}
+
+.ex8:hover {
+    background: #00ff00;
+    color: #000000;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.6);
+    transform: scale(1.05);
+}
+
+.ex8 img {
+    width: 100px;
+    height: auto;
+    border-radius: 6px;
+    border: 1px solid #00ff00;
+}
+
+@media (max-width: 600px) {
+    .ex8 {
+        padding: 15px 25px;
+        width: 100%;
+        font-size: 0.95rem;
+    }
+    .ex8 img {
+        width: 70px;
+    }
+}
+
+/* ===================================
+   EXERCÍCIO 9 - FLEX DIRECTION
+   =================================== */
+.ex9 {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.item {
+    flex: 1;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    color: #00ccff;
+    padding: 25px;
+    text-align: center;
+    border: 2px solid #00ccff;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0 0 10px rgba(0, 204, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.item:hover {
+    box-shadow: 0 0 20px rgba(0, 204, 255, 0.5);
+    transform: translateY(-5px);
+}
+
+@media (max-width: 600px) {
+    .ex9 {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .item {
+        padding: 15px;
+    }
+}
+
+/* ===================================
+   MODAIS
+   =================================== */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.modal-content {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+    margin: 10% auto;
+    padding: 30px;
+    border: 2px solid #00ff00;
+    width: 85%;
+    max-width: 500px;
+    border-radius: 10px;
+    color: #ffffff;
+    box-shadow: 0 0 30px rgba(0, 255, 0, 0.3);
+}
+
+.modal-content h3 {
+    color: #00ff00;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    text-shadow: 0 0 5px rgba(0, 255, 0, 0.3);
+}
+
+.modal-content p {
+    color: #cccccc;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.modal-content ul {
+    color: #cccccc;
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+.modal-content li {
+    margin-bottom: 10px;
+    color: #00ff00;
+}
+
+.modal-content a {
+    color: #00ff00;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.modal-content a:hover {
+    color: #00ccff;
+    text-decoration: underline;
+}
+
+.close {
+    color: #00ff00;
+    float: right;
+    font-size: 32px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.close:hover {
+    color: #ff0000;
+    text-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+}
+
+/* ===================================
+   FOOTER
+   =================================== */
+footer {
+    text-align: center;
+    color: #666666;
+    margin-top: 50px;
+    padding-top: 30px;
+    border-top: 1px solid #333;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 5px 0;
+    color: #666666;
+}

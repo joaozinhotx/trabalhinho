@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Queries - Feito por Jotinha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📱 Media Queries - Feito por Jotinha</h1>
+
+        <!-- Exercício 1 -->
+        <section>
+            <h2> Exercício 1 - Flex</h2>
+            <p>3 caixas lado a lado → coluna no celular</p>
+            <div class="ex1">
+                <div class="box">Caixa 1</div>
+                <div class="box">Caixa 2</div>
+                <div class="box">Caixa 3</div>
+            </div>
+        </section>
+
+        <!-- Exercício 2 -->
+        <section>
+            <h2> Exercício 2 - Header</h2>
+            <p>Header verde no desktop → vermelho no celular</p>
+            <div class="ex2">
+                <h3>Meu Header</h3>
+                <p>Muda de cor ao redimensionar!</p>
+            </div>
+        </section>
+
+        <!-- Exercício 3 -->
+        <section>
+            <h2> Exercício 3 - Texto</h2>
+            <p>Texto grande → pequeno no celular</p>
+            <p class="ex3">Texto que muda de tamanho!</p>
+        </section>
+
+        <!-- Exercício 4 -->
+        <section>
+            <h2>Exercício 4 - Menu</h2>
+            <p>Menu horizontal → vertical no celular</p>
+            <nav class="ex4">
+                <a href="#" onclick="abrirSobre()">Sobre</a>
+                <a href="#" onclick="abrirContato()">Contato</a>
+                <a href="#">Home</a>
+            </nav>
+        </section>
+
+        <!-- Exercício 5 -->
+        <section>
+            <h2> Exercício 5 - Largura</h2>
+            <p>50% no desktop → 100% no celular</p>
+            <div class="ex5">Caixa responsiva</div>
+        </section>
+
+        <!-- Exercício 6 -->
+        <section>
+            <h2> Exercício 6 - Grid</h2>
+            <p>4 colunas → 1 coluna no celular</p>
+            <div class="ex6">
+                <div class="card">Card 1</div>
+                <div class="card">Card 2</div>
+                <div class="card">Card 3</div>
+                <div class="card">Card 4</div>
+            </div>
+        </section>
+
+        <!-- Exercício 7 -->
+        <section>
+            <h2> Exercício 7 - Ocultar</h2>
+            <p>Imagem visível → oculta no celular</p>
+            <div class="ex7-img">
+                <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcR31pirX2nYt3Hu2mb8H_fVwlRc0G7IscqN81Q7CjSr5aOYS85ggqhWMwVs670BJe6rcynB70OHKYK19tO0311MWEdMUcZvnhPkHnwB_yC0ohVMxKKVMFyoPFQ_g-VxSzX-LGezDpzMm0JyWkJ25OJzGIPMqQP3c9t_eA&s=19&ec=121516174" alt="Imagem">
+                <p>Imagem (some no celular )</p>
+            </div>
+            <p>Texto sempre visível</p>
+        </section>
+
+        <!-- Exercício 8 -->
+        <section>
+            <h2> Exercício 8 - Botão</h2>
+            <p>Botão grande no desktop → menor no celular</p>
+            <button class="ex8">
+                <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcR31pirX2nYt3Hu2mb8H_fVwlRc0G7IscqN81Q7CjSr5aOYS85ggqhWMwVs670BJe6rcynB70OHKYK19tO0311MWEdMUcZvnhPkHnwB_yC0ohVMxKKVMFyoPFQ_g-VxSzX-LGezDpzMm0JyWkJ25OJzGIPMqQP3c9t_eA&s=19&ec=121516174" alt="Clique aqui">
+                Clique aqui!
+            </button>
+        </section>
+
+        <!-- Exercício 9 -->
+        <section>
+            <h2> Exercício 9 - Flex Direction</h2>
+            <p>Row → column no celular</p>
+            <div class="ex9">
+                <div class="item">Item 1</div>
+                <div class="item">Item 2</div>
+                <div class="item">Item 3</div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Desenvolvido para aprender Media Queries com o prof jotinha</p>
+            <p>© 2026 - Exercícios de Web Design Responsivo</p>
+        </footer>
+    </div>
+
+    <!-- Modal Sobre -->
+    <div id="modalSobre" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="fecharSobre( )">&times;</span>
+            <h3>📚 Sobre Media Queries</h3>
+            <p>
+                <strong>Media Queries</strong> é uma funcionalidade do CSS que permite aplicar estilos diferentes dependendo do tamanho da tela do dispositivo.
+            </p>
+            <p>
+                Com media queries, você consegue fazer um site que funciona bem em:
+            </p>
+            <ul>
+                <li>📱 Celulares (até 600px)</li>
+                <li>📱 Tablets (até 768px)</li>
+                <li>🖥️ Computadores (acima de 768px)</li>
+            </ul>
+            <p>
+                <strong>Por que usar?</strong> Porque as pessoas acessam sites de diferentes dispositivos, e você quer que seu site fique bonito em todos eles!
+            </p>
+            <p>
+                <strong>Exemplo:</strong> Um menu que é horizontal no desktop pode virar vertical no celular para economizar espaço.
+            </p>
+        </div>
+    </div>
+
+    <!-- Modal Contato -->
+    <div id="modalContato" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="fecharContato()">&times;</span>
+            <h3>📞 Entre em Contato</h3>
+            <p>
+                <strong>Telefone:</strong> <a href="tel:1198654390">📱 (11) 98654-390</a>
+            </p>
+            <p>
+                Clique no telefone acima para ligar direto!
+            </p>
+            <p style="margin-top: 20px; color: #666666; font-size: 0.9rem;">
+                Estamos aqui para ajudar com qualquer dúvida sobre Media Queries! 😊
+            </p>
+        </div>
+    </div>
+
+    <script>
+        // Funções para abrir e fechar modal Sobre
+        function abrirSobre() {
+            document.getElementById("modalSobre").style.display = "block";
+        }
+
+        function fecharSobre() {
+            document.getElementById("modalSobre").style.display = "none";
+        }
+
+        // Funções para abrir e fechar modal Contato
+        function abrirContato() {
+            document.getElementById("modalContato").style.display = "block";
+        }
+
+        function fecharContato() {
+            document.getElementById("modalContato").style.display = "none";
+        }
+
+        // Fechar modal ao clicar fora dele
+        window.onclick = function(event) {
+            var modalSobre = document.getElementById("modalSobre");
+            var modalContato = document.getElementById("modalContato");
+            
+            if (event.target == modalSobre) {
+                modalSobre.style.display = "none";
+            }
+            if (event.target == modalContato) {
+                modalContato.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>
